@@ -1,0 +1,2 @@
+# Connor levels A.K.A Mountain
+My levels are based on mountains with the first level at the base of the mountain near the ocean and the second up near the peak. The levels feature ice which the ball slides on. There was an an attempt to add piles of snow to slow down the ball, but that couldn't be done in time. The levels have a retro look to them. 
